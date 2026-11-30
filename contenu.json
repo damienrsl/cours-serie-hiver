@@ -142,11 +142,11 @@
     {
      "q": "Reprise d'humidité conventionnelle du coton dans le règlement européen ?",
      "options": [
+      "18,25 %",
       "1,50 %",
-      "8,50 %",
-      "18,25 %"
+      "8,50 %"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "8,50 % pour le coton normal. La laine peignée est à 18,25 % et le polyester à 1,50 %.",
      "ko": "Non : 8,50 %. 1,50 % est le polyester et 18,25 % la laine peignée."
     },
@@ -231,11 +231,11 @@
     {
      "q": "À quelle étape de l'histoire correspond le 6 octobre 1981 ?",
      "options": [
-      "L'invention du Synchilla",
       "Le dépôt de la marque PolarFleece",
+      "L'invention du Synchilla",
       "L'incendie de l'usine"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Le dépôt de la marque PolarFleece par Malden Mills, selon Wikipédia. L'incendie date de 1995.",
      "ko": "Non : c'est le dépôt de la marque PolarFleece. L'invention est datée de 1979 et l'incendie de 1995."
     },
@@ -252,11 +252,11 @@
     {
      "q": "Veste en polaire zippée d'Uniqlo le 30/11/2026, en promotion :",
      "options": [
+      "79,90 €",
       "9,90 €",
-      "29,90 €",
-      "79,90 €"
+      "29,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "29,90 €, au lieu de 34,90 €, sur le catalogue d'Uniqlo France le 30/11/2026.",
      "ko": "Non : 29,90 € en promotion, au lieu de 34,90 €."
     }
@@ -321,10 +321,10 @@
      "q": "Le pouvoir gonflant mesure…",
      "options": [
       "La chaleur totale de la doudoune",
-      "Le volume gonflé d'une quantité donnée de duvet",
-      "Le prix du duvet"
+      "Le prix du duvet",
+      "Le volume gonflé d'une quantité donnée de duvet"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Le volume qu'occupe une once de duvet gonflé : un rendement, pas une chaleur totale.",
      "ko": "Non : c'est le volume gonflé d'une quantité donnée de duvet. La chaleur dépend aussi de la quantité."
     },
@@ -341,11 +341,11 @@
     {
      "q": "Quel pouvoir gonflant Uniqlo annonce-t-il pour la Ultra Light Down ?",
      "options": [
-      "550",
       "750",
-      "950"
+      "950",
+      "550"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "750, mesuré sur la matière brute avec la méthode IDFB.",
      "ko": "Non : 750, mesuré sur la matière brute, pas sur la doudoune finie."
     }
@@ -409,22 +409,22 @@
     {
      "q": "Sur une toile duck, un numéro plus petit signifie…",
      "options": [
-      "Une toile plus légère",
       "Une toile plus lourde",
-      "Une toile imperméable"
+      "Une toile imperméable",
+      "Une toile plus légère"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Une toile plus lourde : le n° 4 pèse environ 24 oz, le n° 12 environ 11,5 oz (Canvas Etc).",
      "ko": "Non : le sens est inverse, un numéro plus petit est une toile plus lourde."
     },
     {
      "q": "12 onces par yard carré font environ…",
      "options": [
-      "340 g/m²",
       "407 g/m²",
-      "1 200 g/m²"
+      "1 200 g/m²",
+      "340 g/m²"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "407 g/m² : 12 × 28,35 g divisés par 0,836 m². Les 340 g de Carhartt sont 12 onces en masse.",
      "ko": "Non : environ 407 g/m². Les 340 g sont la masse de 12 onces, pas un poids au mètre carré."
     },
@@ -498,22 +498,22 @@
     {
      "q": "1 oz par yard carré, en g/m², fait environ…",
      "options": [
-      "3,4",
       "33,9",
+      "3,4",
       "339"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "33,9 : 28,35 g divisés par 0,836 m².",
      "ko": "Non : 33,9 g/m². Un denim de 12 oz pèse donc environ 407 g/m²."
     },
     {
      "q": "Que contient le « Pantalon doublé chaud » d'Uniqlo (30/11/2026) ?",
      "options": [
-      "Du denim doublé flanelle",
       "Du polyamide doublé polaire",
-      "De la toile de coton doublée laine"
+      "De la toile de coton doublée laine",
+      "Du denim doublé flanelle"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Du polyamide et de l'élasthanne à l'extérieur, une doublure en polaire de polyester.",
      "ko": "Non : l'extérieur est en 90 % polyamide et 10 % élasthanne, la doublure en polaire de polyester."
     },
@@ -583,22 +583,22 @@
     {
      "q": "En Europe, une chaussure « cuir enduit » a une couche d'enduction…",
      "options": [
-      "De 0,15 mm au plus",
       "Supérieure à 0,15 mm, jusqu'à un tiers de l'épaisseur",
-      "Supérieure à la moitié de l'épaisseur"
+      "Supérieure à la moitié de l'épaisseur",
+      "De 0,15 mm au plus"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Supérieure à 0,15 mm mais d'au plus un tiers de l'épaisseur totale (DGCCRF).",
      "ko": "Non : plus de 0,15 mm, jusqu'à un tiers de l'épaisseur. En dessous de 0,15 mm, c'est du « cuir »."
     },
     {
      "q": "Pourquoi la Dr. Martens 1460 s'appelle-t-elle ainsi ?",
      "options": [
-      "Elle pèse 1 460 g",
       "Elle est sortie le 1er avril 1960",
-      "Elle coûtait 14,60 £"
+      "Elle coûtait 14,60 £",
+      "Elle pèse 1 460 g"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Elle est lancée le 1er avril 1960 : 1-4-60.",
      "ko": "Non : le nom vient de la date de lancement, le 1er avril 1960."
     },
@@ -668,11 +668,11 @@
     {
      "q": "Vibram est…",
      "options": [
-      "Un type de cuir",
       "Une marque de semelles en caoutchouc",
+      "Un type de cuir",
       "Un montage de chaussure"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Une marque de semelles : elle ne dit rien du cuir ni du montage.",
      "ko": "Non : c'est une marque de semelles en caoutchouc, brevetée en 1937 par Vitale Bramani."
     },
@@ -763,22 +763,22 @@
     {
      "q": "Pour qu'un mélange puisse s'appeler « laine vierge », il faut au moins…",
      "options": [
+      "90 % de laine vierge",
       "5 % de laine vierge",
-      "25 % de laine vierge",
-      "90 % de laine vierge"
+      "25 % de laine vierge"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "25 % du poids total, et toute la laine du mélange doit être vierge (règlement UE 1007/2011, article 8).",
      "ko": "Non : au moins 25 % du poids du mélange, avec une laine vierge (article 8 du règlement)."
     },
     {
      "q": "Combien de laine dans la chaussette HEATTECH côtelée homme d'Uniqlo ?",
      "options": [
+      "60 %",
       "0 %",
-      "30 %",
-      "60 %"
+      "30 %"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "0 % : acrylique, polyester, viscose, coton, élasthanne et polyamide.",
      "ko": "Non : 0 %. La composition liste acrylique, polyester, viscose, coton, élasthanne et polyamide."
     }
@@ -842,33 +842,33 @@
     {
      "q": "L'EN 511 évalue les gants sur…",
      "options": [
-      "Le froid convectif, le froid de contact et l'eau",
       "La taille et la résistance à la coupure",
+      "Le froid convectif, le froid de contact et l'eau",
       "La durée de la fonction tactile"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Trois critères : froid convectif (0 à 4), froid de contact (0 à 4), pénétration d'eau (0 ou 1).",
      "ko": "Non : l'EN 511 note le froid convectif, le froid de contact et la pénétration d'eau."
     },
     {
      "q": "La doublure du Hestra Andrew est en…",
      "options": [
+      "Cachemire",
       "Polaire",
-      "Laine mérinos tricotée",
-      "Cachemire"
+      "Laine mérinos tricotée"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "Un tricot de laine mérinos, selon la page de Hestra.",
      "ko": "Non : la page de Hestra parle d'une doublure tricotée en laine mérinos."
     },
     {
      "q": "Prix des gants HEATTECH doublés d'Uniqlo le 30/11/2026 :",
      "options": [
+      "59,90 €",
       "9,90 €",
-      "24,90 €",
-      "59,90 €"
+      "24,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "24,90 € sur le catalogue d'Uniqlo France le 30/11/2026.",
      "ko": "Non : 24,90 €."
     }
@@ -928,22 +928,22 @@
     {
      "q": "D'où vient l'idée des 40 % de chaleur perdue par la tête ?",
      "options": [
-      "D'un manuel de survie de l'armée américaine",
       "D'une étude de Harvard",
-      "D'un test Gore-Tex"
+      "D'un test Gore-Tex",
+      "D'un manuel de survie de l'armée américaine"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "D'un manuel de survie de l'armée américaine, d'après Vreeman et Carroll (BMJ).",
      "ko": "Non : d'un manuel de survie de l'armée américaine, dont l'expérience laissait la tête nue."
     },
     {
      "q": "Le Harris Tweed est tissé…",
      "options": [
-      "À la main, aux Hébrides extérieures",
       "En usine, à Londres",
+      "À la main, aux Hébrides extérieures",
       "N'importe où, c'est un nom de modèle"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "À la main par les habitants, chez eux, dans les Hébrides extérieures (loi de 1993).",
      "ko": "Non : la loi de 1993 impose un tissage à la main dans les Hébrides extérieures."
     },
@@ -1048,31 +1048,31 @@
     {
      "q": "Pour savoir si une boot peut être ressemelée, quelle question poser ?",
      "options": [
-      "Quel est le montage, cousu ou cimenté ?",
       "Est-ce du cuir véritable ?",
+      "Quel est le montage, cousu ou cimenté ?",
       "Quelle est la pointure ?"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Le montage : une semelle cousue se change, une semelle cimentée presque jamais.",
      "ko": "Non : c'est le montage, cousu ou cimenté. « Cuir véritable » ne dit rien de la semelle."
     },
     {
      "q": "1 oz par yard carré vaut, en g/m²…",
      "options": [
-      "3,39",
       "33,9",
-      "339"
+      "339",
+      "3,39"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "33,9 g/m². Une toile de 12 oz fait donc environ 407 g/m².",
      "ko": "Non : 33,9 g/m², soit 407 g/m² pour 12 oz."
     },
     {
      "q": "Lequel de ces éléments est une mesure, pas un mot de vente ?",
      "options": [
-      "Premium",
+      "Authentique",
       "Grammage 200 g/m²",
-      "Authentique"
+      "Premium"
      ],
      "bonne": 1,
      "ok": "Un grammage se mesure et se vérifie. « Premium » et « authentique » ne se mesurent pas.",
@@ -1145,21 +1145,21 @@
      "q": "Chez Uniqlo France le 30/11/2026, la Ultra Light Down coûte…",
      "options": [
       "29,90 €",
-      "79,90 €",
-      "199,90 €"
+      "199,90 €",
+      "79,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "79,90 €, sans promotion, sur sa fiche le 30/11/2026.",
      "ko": "Non : 79,90 €. Le 13/11, l'ancien dossier la relevait à 59,90 €, barré 79,90 €."
     },
     {
      "q": "Lequel de ces articles Uniqlo est le moins cher le 30/11/2026 ?",
      "options": [
+      "La polaire zippée en promotion",
       "Les chaussettes HEATTECH côtelées homme",
-      "Les gants HEATTECH doublés",
-      "La polaire zippée en promotion"
+      "Les gants HEATTECH doublés"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "Les chaussettes, à 7,90 €. Les gants sont à 24,90 € et la polaire à 29,90 €.",
      "ko": "Non : les chaussettes HEATTECH, à 7,90 €."
     },
@@ -1177,5 +1177,6 @@
   }
  ],
  "credits_titre": "Sources : règlement (UE) 1007/2011 (étiquetage des fibres, articles 7 à 10, annexe IX), directive 94/11/CE et DGCCRF (étiquetage des chaussures), Wikipédia (polaire, fill power, Harris Tweed, flanelle, Goodyear welt), Engineering Toolbox, Callewaert et coll. (2014) et Herring et Richie (1990) via PubMed, ACS Omega (2025), BMJ (Vreeman et Carroll, 2007), Switchback Travel, Printful, Canvas Etc, Woolwise et CSIRO, EN 511 (Watson Gloves, Mechanix), Uniqlo France, Decathlon Pro, Carhartt WIP, Asket, Hestra, Darn Tough, Paraboot, Danner, Red Wing, Empereur, Traclet, Zalando. Les faits, les contradictions, les incertains et les liens sont dans <a href=\"https://github.com/damienrsl/cours-serie-hiver/blob/main/recherche.md\">recherche.md sur GitHub</a>. Retour au <a href=\"https://damienrsl.github.io/cours-vetement/\">hub du cours</a>. Photos Wikimedia Commons, créditées sous chaque image.",
- "credits": []
+ "credits": [],
+ "_melange": true
 }
