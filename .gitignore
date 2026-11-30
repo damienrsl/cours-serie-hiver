@@ -1,0 +1,5 @@
+outils/
+captures/
+img/_non-utilisees/
+.DS_Store
+*.bak*
